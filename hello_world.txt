@@ -1,2 +1,3 @@
 Hello World!
 I am learning how to use git and github!!
+First lesson complete and successful.
